@@ -1,0 +1,3 @@
+# Optional: only source_adapter.py native PDF extraction requires this.
+# Core prepare/finalize workflow requires Python 3.10+ standard library only.
+pypdf>=5.0,<7
